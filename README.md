@@ -5,9 +5,9 @@ A console-based Tic Tac Toe game developed in C++ using arrays, loops, and condi
 
 ## Overview
 
-The Tic Tac Toe Game is a console-based C++ application that demonstrates fundamental programming concepts such as arrays, loops, functions, and conditional statements.
+The Tic Tac Toe Game is a console-based C++ application developed using arrays, loops, functions, and conditional statements.
 
-The game allows two players to play Tic Tac Toe, detects wins and draws automatically, and provides an option to replay the game.
+This application allows two players to play Tic Tac Toe on a 3x3 board. The game automatically detects wins, losses, and draws, and also provides an option to replay the game after it ends.
 
 ## Features
 
@@ -16,6 +16,7 @@ The game allows two players to play Tic Tac Toe, detects wins and draws automati
 * Win Detection
 * Draw Detection
 * Replay Option
+* Interactive Console-Based Interface
 
 ## Technologies Used
 
@@ -27,24 +28,55 @@ The game allows two players to play Tic Tac Toe, detects wins and draws automati
 
 ## Files
 
-* main.cpp - Source Code
+* `main.cpp` - Source Code
+* `game.exe` - Executable File (generated after compilation)
 
 ## How to Run
 
 ### Compile
 
+```bash
 g++ main.cpp -o game
+```
 
 ### Run
 
+```bash
 game.exe
+```
 
-## Game Rules
+or
 
-* Player X starts first.
-* Players take turns entering positions from 1 to 9.
-* First player to align three symbols horizontally, vertically, or diagonally wins.
-* If all positions are filled and no player wins, the game ends in a draw.
+```bash
+cmd /c game.exe
+```
+
+## Sample Gameplay
+
+```text
+1 | 2 | 3
+---------
+4 | 5 | 6
+---------
+7 | 8 | 9
+
+Player X -> 1
+Player O -> 5
+Player X -> 2
+Player O -> 8
+Player X -> 3
+
+Player X Wins!
+```
+
+## Concepts Used
+
+* Arrays
+* Functions
+* Loops
+* Conditional Statements
+* Game Logic
+* User Input Handling
 
 ## Author
 
